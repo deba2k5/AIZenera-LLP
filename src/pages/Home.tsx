@@ -31,6 +31,15 @@ export default function Home() {
         <div className="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#8E5BFF]/10 blur-3xl animate-[float_16s_ease-in-out_infinite]" />
         <div className="container-site grid items-center gap-12 pb-16 pt-10 sm:pt-16 lg:grid-cols-12 lg:gap-10 lg:pb-24">
           <div className="lg:col-span-6">
+            <Link
+              to="/hirex"
+              className="group mb-7 inline-flex animate-rise items-center gap-2.5 rounded-full border border-line bg-white/80 py-1.5 pl-1.5 pr-4 text-sm shadow-sm transition-colors hover:border-ink"
+            >
+              <HirexMark className="h-7 w-7" />
+              <span className="rounded-full bg-ink px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#c8ff2e]">New</span>
+              <span className="text-ink/80">Meet <b className="font-semibold text-ink">Hirex</b>, our AI placement-prep platform</span>
+              <ArrowRight size={14} className="text-ink/60 transition-transform group-hover:translate-x-0.5" />
+            </Link>
             <p className="eyebrow animate-rise [animation-delay:.05s]">Digital Strategy · Design · Technology</p>
             <h1 className="reveal h-display mt-5">
               <SplitText delay={150} step={70}>Your next big idea deserves a <em className="text-accent">better</em> digital home.</SplitText>
@@ -41,6 +50,7 @@ export default function Home() {
             <div className="mt-10 flex animate-rise flex-wrap gap-3 [animation-delay:.26s]">
               <Link to="/contact" className="btn-primary">Start a Project <ArrowUpRight size={16} /></Link>
               <a href="#services" className="btn-outline">Discover What We Do</a>
+              <Link to="/hirex" className="btn-outline"><HirexMark className="h-5 w-5" /> Explore Hirex</Link>
             </div>
           </div>
 
@@ -52,6 +62,18 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
               <p className="absolute bottom-5 left-5 right-5 font-serif text-lg italic text-white/90 sm:text-xl">“Where ideas meet the screen.”</p>
             </div>
+            <Link
+              to="/hirex"
+              aria-label="Hirex: make every student placement-ready"
+              className="group absolute left-4 top-4 hidden max-w-[calc(100%-2rem)] sm:flex items-center gap-3 rounded-2xl border border-white/10 bg-[#0c0c0e]/90 p-3 pr-4 text-ivory shadow-[0_20px_40px_-20px_rgba(0,0,0,.7)] backdrop-blur transition-transform duration-500 hover:-translate-y-0.5 sm:left-6 sm:top-6 lg:-left-6"
+            >
+              <HirexMark className="h-11 w-11" />
+              <span className="min-w-0">
+                <span className="flex items-center gap-2"><HirexWordmark className="text-lg leading-none" /><span className="rounded-full bg-[#c8ff2e]/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#c8ff2e]">Our product</span></span>
+                <span className="mt-1 block truncate text-[13px] text-white/60">Make every student placement-ready</span>
+              </span>
+              <ArrowUpRight size={16} className="shrink-0 text-white/50 transition-colors group-hover:text-[#c8ff2e]" />
+            </Link>
           </div>
         </div>
       </section>
