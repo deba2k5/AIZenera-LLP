@@ -28,6 +28,7 @@ const pages = [
   { path: "/industries", title: `Industries | ${BRAND}`, h1: "Industries we serve", desc: "Digital solutions from AIZenera for cafés, restaurants, schools, enterprises, events, startups and local businesses.", priority: "0.7" },
   { path: "/work", title: `Our Work | ${BRAND}`, h1: "Our Work", desc: "Websites and digital products designed and built by AIZenera.", list: projects.map((p) => p.title), priority: "0.8" },
   { path: "/courses", title: `AI Courses | ${BRAND}`, h1: "AI Courses by AIZenera", desc: "Practical AI courses and training by AIZenera — for students, professionals, teams and institutions.", list: courses, priority: "0.9" },
+  { path: "/hirex", title: `Hirex — AI Placement Preparation Platform | ${BRAND}`, h1: "Hirex: make every student placement-ready", desc: "Hirex by AIZenera: proctored aptitude, English, AI and coding tests plus a spoken AI interview, an exam builder, mail agent and recruiter console. Free trial for every student, Pro from ₹199, Enterprise for colleges from ₹20,000.", list: ["Free trial: one attempt at each of the 6 sections", "Hirex Pro: ₹199 / 1 month, ₹599 / 6 months, ₹999 / 1 year", "Hirex Enterprise: ₹20,000 / 3 months or ₹60,000 / 1 year, 2 recruiters and 500 students"], priority: "0.9" },
   { path: "/contact", title: `Contact | ${BRAND}`, h1: "Contact AIZenera", desc: "Start a project with AIZenera. Tell us what you're planning — email aizenera2025@gmail.com.", priority: "0.8" },
   { path: "/privacy", title: `Privacy Policy | ${BRAND}`, h1: "Privacy Policy", desc: "How AIZenera handles information submitted through this website.", priority: "0.2" },
   { path: "/terms", title: `Terms & Conditions | ${BRAND}`, h1: "Terms & Conditions", desc: "Terms for using the AIZenera website.", priority: "0.2" },
@@ -35,7 +36,7 @@ const pages = [
   ...projects.map((p) => ({ path: `/work/${p.slug}`, title: `${p.title} | ${BRAND}`, h1: p.title, desc: p.text, priority: "0.6" })),
 ];
 
-const nav = [["/", "Home"], ["/about", "About Us"], ["/services", "Services"], ["/industries", "Industries"], ["/work", "Our Work"], ["/courses", "AI Courses"], ["/contact", "Contact"]];
+const nav = [["/", "Home"], ["/about", "About Us"], ["/services", "Services"], ["/industries", "Industries"], ["/work", "Our Work"], ["/courses", "AI Courses"], ["/hirex", "Hirex"], ["/contact", "Contact"]];
 
 function render(page, { noindex = false } = {}) {
   const url = `${SITE}${page.path}`;

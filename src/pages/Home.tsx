@@ -8,6 +8,7 @@ import { projects, projectCategories } from "../data/projects";
 import { SectionHeading, ServiceCard, IndustryCard, ProjectCard, CTASection } from "../components/ui";
 import { site } from "../config/site";
 import { SplitText, Parallax, Marquee } from "../lib/motion";
+import { HirexMark, HirexWordmark } from "../components/HirexMark";
 
 export const steps = [
   { n: "01", t: "Discover", d: "Understand the client, audience, objectives, requirements, and budget." },
@@ -70,6 +71,31 @@ export default function Home() {
               <p className="mt-1 text-sm text-white/50">{d}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* PRODUCT: HIREX */}
+      <section aria-labelledby="hirex-home" className="section border-b border-line">
+        <div className="container-site grid items-center gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <p className="eyebrow">Our product</p>
+            <div className="reveal mt-6 flex items-center gap-4">
+              <HirexMark className="h-14 w-14" />
+              <div><HirexWordmark className="block text-3xl leading-none text-ink [&_span]:text-accent" /><span className="mt-1 block text-sm text-muted">AI placement preparation & assessment</span></div>
+            </div>
+            <h2 id="hirex-home" className="h-section reveal mt-8"><SplitText delay={120}>{<>Make every student <em>placement-ready.</em></>}</SplitText></h2>
+            <p className="lead reveal mt-6">Proctored tests, live coding and a spoken AI interview from each student's CV, marked by AI, with a console for the placement cell. Free for every student to try.</p>
+            <div className="reveal mt-8 flex flex-wrap gap-3">
+              <Link to="/hirex" className="btn-primary">Explore Hirex <ArrowRight size={16} /></Link>
+              <a href="https://hirex-navy.vercel.app" target="_blank" rel="noopener noreferrer" className="btn-outline">Try it free <ArrowUpRight size={16} /></a>
+            </div>
+          </div>
+          <Link to="/hirex" className="reveal group block lg:col-span-7" aria-label="Explore Hirex">
+            <div className="overflow-hidden rounded-2xl border border-black/10 bg-[#0c0c0e] shadow-[0_40px_80px_-40px_rgba(23,23,23,.55)] transition-transform duration-700 group-hover:-translate-y-1">
+              <div className="flex items-center gap-1.5 border-b border-white/10 px-3 py-2"><span className="h-2 w-2 rounded-full bg-[#FF5F57]" /><span className="h-2 w-2 rounded-full bg-[#FEBC2E]" /><span className="h-2 w-2 rounded-full bg-[#28C840]" /><span className="ml-3 text-[11px] text-white/35">hirex-navy.vercel.app</span></div>
+              <img src="/images/hirex/console.webp" alt="Hirex recruiter console with candidates, section performance and recent activity" loading="lazy" className="w-full" />
+            </div>
+          </Link>
         </div>
       </section>
 

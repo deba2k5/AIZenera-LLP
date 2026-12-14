@@ -11,6 +11,7 @@ export const navLinks = [
   { to: "/industries", label: "Industries" },
   { to: "/work", label: "Our Work" },
   { to: "/courses", label: "AI Courses" },
+  { to: "/hirex", label: "Hirex" },
   { to: "/contact", label: "Contact" },
 ];
 
